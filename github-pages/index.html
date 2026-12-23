@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>비밀번호 비서 (OfferPassword) 지원 안내</title>
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#main-content" class="skip-link">본문으로 건너뛰기</a>
+    <nav class="site-nav" aria-label="주 메뉴">
+      <ul>
+        <li><a href="./" aria-current="page">비밀번호 비서 안내</a></li>
+        <li><a href="./privacy/">개인정보 처리방침</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <h1 id="main-content" tabindex="-1">비밀번호 비서 (OfferPassword)</h1>
+    <p class="meta">지원 플랫폼: Android (11 이상) · iOS (16 이상)</p>
+
+    <div class="callout">
+      <p><strong>저장된 비밀번호와 아이디는 사용자 기기 안에만 암호화해 보관합니다.</strong> 별도의 회원가입이나 서버 동기화 없이 사용할 수 있습니다.</p>
+    </div>
+
+    <section>
+      <h2>주요 기능</h2>
+      <ul>
+        <li><strong>쉬운 찾기</strong>: "네이버 비밀번호 뭐야?"처럼 말하거나 글자로 물어보면 큰 글씨로 바로 보여 줍니다.</li>
+        <li><strong>다양한 입력</strong>: 말로 입력, 수첩·메모 사진으로 글자 읽기, 붙여넣기, 직접 입력을 지원합니다.</li>
+        <li><strong>기기 내 암호화 보관</strong>: Android Keystore와 iOS Keychain을 이용해 AES-256-GCM으로 암호화해 기기에만 저장합니다.</li>
+        <li><strong>앱 잠금 선택</strong>: 지문, Face ID, 기기 암호로 앱 잠금을 켜거나 끌 수 있습니다.</li>
+        <li><strong>암호 백업 및 옮기기</strong>: 암호가 걸린 <code>.opwb</code> 백업 파일로 Android와 iOS 사이에서 안전하게 옮길 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>자주 묻는 질문</h2>
+      <h3>1. 새 기기로 비밀번호를 옮기려면 어떻게 하나요?</h3>
+      <p>기존 기기에서 <strong>내보내기 &gt; 암호 백업 파일(.opwb)</strong>로 백업 비밀번호를 정해 저장한 뒤, 새 기기에서 <strong>가져오기</strong>로 해당 파일을 선택하면 됩니다. 백업 비밀번호를 잊으면 백업 파일을 열 수 없으니 주의해 주세요.</p>
+
+      <h3>2. 앱을 삭제하면 저장된 비밀번호는 어떻게 되나요?</h3>
+      <p>비밀번호를 외부 서버에 보관하지 않으므로, 앱을 삭제하면 기기 안에 저장된 데이터도 함께 삭제됩니다. 삭제 전에 반드시 암호 백업 파일(.opwb)을 안전한 곳에 보관해 주세요.</p>
+
+      <h3>3. 말로 찾기나 사진으로 입력이 안 될 때는 어떻게 하나요?</h3>
+      <p>기기 설정에서 <strong>마이크</strong>, <strong>음성 인식(iOS)</strong>, <strong>카메라</strong> 권한이 허용되어 있는지 확인해 주세요. 권한을 허용하지 않아도 글자 입력과 검색 기능은 모두 사용할 수 있습니다.</p>
+    </section>
+
+    <section class="card">
+      <h2>고객 지원 및 문의</h2>
+      <p>사용 중 불편한 점, 오류 신고, 개선 건의는 아래 이메일로 보내 주세요. 문의 메일에는 <strong>실제 비밀번호나 민감한 계정 정보를 적지 마세요.</strong></p>
+      <p>이메일: <a href="mailto:offerpass.app@gmail.com">offerpass.app@gmail.com</a></p>
+      <p>오류 신고 시 앱 버전, 사용 중인 기종, 운영체제(Android/iOS) 버전을 함께 적어 주시면 빠르게 확인할 수 있습니다. (앱 화면 맨 아래 <strong>문의하기</strong> 버튼에서 자동으로 채울 수 있습니다.)</p>
+      <div class="action-list">
+        <a class="button-link" href="mailto:offerpass.app@gmail.com?subject=%5B%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%20%EB%B9%84%EC%84%9C%5D%20%EB%AC%B8%EC%9D%98">이메일로 문의하기</a>
+        <a class="button-link" href="./privacy/">개인정보 처리방침 보기</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>비밀번호 비서 (OfferPassword) · 문의: <a href="mailto:offerpass.app@gmail.com">offerpass.app@gmail.com</a></p>
+  </footer>
+</body>
+</html>
